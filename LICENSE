@@ -1,0 +1,33 @@
+InkNote 墨记 — Source-Available License
+Copyright (c) 2026 InkNote. All rights reserved.
+
+本仓库采用“源码可见”（source-available）授权，不是开源软件。
+
+1. 源码
+   你可以出于查看、评估和反馈的目的浏览本仓库源码。
+   未经版权所有者事先书面许可，不得复制、修改、合并、发布、分发、
+   再许可或销售本仓库源码的全部或任何部分，也不得将其用于商业产品或服务。
+
+2. 官方安装包
+   Releases 中发布的官方安装包，可免费用于个人、非商业用途。
+   商业使用、企业内部部署、二次分发或捆绑销售，需要获得单独的商业授权。
+
+3. 商标
+   “InkNote”“墨记”及相关标识归版权所有者所有。未经许可，不得在衍生作品
+   或宣传材料中使用，以免造成官方来源的混淆。
+
+4. 免责声明
+   本软件按“现状”提供，不附带任何明示或暗示的担保，包括但不限于适销性、
+   特定用途适用性和不侵权的担保。在任何情况下，作者或版权持有人均不对
+   因本软件或本软件的使用或其他交易而产生的任何索赔、损害或其他责任负责。
+
+5. 授权咨询
+   商业授权、合作或其他许可问题，请通过本仓库的 Issues 联系作者。
+
+---
+
+InkNote is source-available, not open source.
+All rights reserved. No part of the source code may be copied, modified,
+distributed, sublicensed, or sold without prior written permission.
+Official binaries in Releases may be used for personal, non-commercial purposes.
+Commercial use requires a separate license.
