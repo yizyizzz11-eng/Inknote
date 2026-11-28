@@ -1,5 +1,9 @@
 # InkNote 墨记
 
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?logo=windows&logoColor=white)
+![Version](https://img.shields.io/badge/version-1.1.1-2ea44f)
+![License](https://img.shields.io/badge/license-Source--Available-orange)
+
 一款面向 Windows 的桌面手写笔记与 PDF 批注应用。导入 PDF 后，可以直接用数位笔或鼠标书写、画线、圈重点、贴文字，并通过多图层管理不同轮次的批注。
 
 ## 主要功能
@@ -21,7 +25,7 @@
 
 ## 安装与启动
 
-在 GitHub Releases 下载最新版本：
+在 [GitHub Releases](https://github.com/yiyizzz11-eng/Inknote/releases/latest) 下载最新版本：
 
 - `InkNote-Setup-x.y.z.exe` — 安装版，可选择安装位置并创建桌面/开始菜单快捷方式。
 - `InkNote-Portable-x.y.z.exe` — 便携版，双击即可运行，不需要安装。
@@ -115,14 +119,16 @@ build/             应用图标与 Windows 启动器
 
 ## 反馈
 
-遇到问题或有建议，欢迎在 [Issues](../../issues) 中反馈。提交前请先搜索是否已有同类问题。
+遇到问题或有建议，欢迎在 [Issues](https://github.com/yiyizzz11-eng/Inknote/issues) 中反馈。提交前请先搜索是否已有同类问题。
+
+安全问题请不要公开提交 Issue，请参考 [SECURITY.md](SECURITY.md) 使用 GitHub 私密漏洞报告。
 
 ## 授权
 
 本仓库为**源码可见（source-available）**，不是开源软件。你可以查看、评估和反馈，但未经作者书面许可，不得复制、修改、分发或用于商业用途。
 
-- 官方安装包仅通过 GitHub Releases 分发，可免费用于个人、非商业用途。
+- 官方安装包仅通过 [GitHub Releases](https://github.com/yiyizzz11-eng/Inknote/releases) 分发，可免费用于个人、非商业用途。
 - 商业使用、企业内部部署、二次分发或捆绑销售，需要单独授权。
-- 商业授权与其他许可问题，请通过 Issues 联系。
+- 商业授权与其他许可问题，请通过 [Issues](https://github.com/yiyizzz11-eng/Inknote/issues) 联系。
 
 完整条款见 [LICENSE](LICENSE)。
