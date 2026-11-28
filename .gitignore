@@ -1,0 +1,42 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+release/
+public/pdfjs/
+
+# 本地测试用浏览器配置（可能包含 Cookie / 历史记录）
+.edge-profile-cdp/
+.edge-profile-v2/
+.edge-profile*/
+
+# 用户笔记与本地数据
+*.inknote
+inknote.json
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+*.tmp
+*.bak
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+id_rsa*
+.npmrc
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
